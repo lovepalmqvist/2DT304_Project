@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "ring_buffer.h": "c",
+        "i2c_helpers.h": "c",
+        "compare": "c",
+        "cstdint": "c"
+    }
+}

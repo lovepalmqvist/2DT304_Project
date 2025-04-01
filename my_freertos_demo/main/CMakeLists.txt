@@ -1,2 +1,10 @@
 idf_component_register(SRCS "my_freertos_demo.c"
+                            "ring_buffer.c"
+                            "ccs811.c"
+                            "i2c_helpers.c"
+                            "mpu6050.c"
+                            "nvs_helpers.c"
+                            "ky039.c"
+                            "thingspeak.c"
+                            "sntp.c"
                     INCLUDE_DIRS ".")
